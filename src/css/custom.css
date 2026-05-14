@@ -94,3 +94,23 @@ figcaption {
   text-align: center;
   color: #7b7b7b;
 }
+
+@media (min-width: 1200px) {
+  [class*='docMainContainer'] > .container {
+    max-width: 1080px;
+  }
+
+  [class*='docMainContainer'] .row {
+    justify-content: center;
+  }
+
+  [class*='docItemCol'] {
+    flex: 0 1 760px;
+    max-width: 760px;
+  }
+
+  [class*='docMainContainer'] .col--3 {
+    flex: 0 0 240px;
+    max-width: 240px;
+  }
+}
